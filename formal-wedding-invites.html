@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Story Digital Wedding Invite Samples | Z Creations</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts (Same as Homepage) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#4A1525',
+              primary: '#E11D48', // Rose Pink
+              light: '#FFF1F2', // Soft Light Pink background
+              accent: '#BE123C'
+            }
+          },
+          fontFamily: {
+            heading: ['Fredoka', 'sans-serif'],
+            body: ['Quicksand', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* SECURITY: Pigilan ang image dragging, selection, at direct pointer grab */
+    img.protected-img {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-user-drag: none;
+      -webkit-touch-callout: none;
+      pointer-events: none;
+    }
+
+    /* SECURITY: Itago ang content kapag sinubukang i-Print o Save as PDF */
+    @media print {
+      body * {
+        display: none !important;
+      }
+      body::after {
+        content: "Protected Content © Z Creations Printing and Invitation. Printing or saving is disabled.";
+        display: block !important;
+        text-align: center;
+        padding: 50px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #E11D48;
+      }
+    }
+  </style>
+</head>
+
+<body oncontextmenu="return false;" class="select-none bg-rose-50/50 font-body text-brand-dark antialiased min-h-screen flex flex-col justify-between">
+
+  <!-- Top Header with Back to Homepage Link -->
+  <header class="bg-white border-b border-rose-100 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-3">
+      <a href="index.html" class="flex items-center space-x-2">
+        <span class="text-2xl">🖨️</span>
+        <span class="font-heading text-lg md:text-xl font-semibold tracking-wide text-brand-primary">
+          Z Creations Printing and Invitation
+        </span>
+      </a>
+
+      <a href="index.html#products" class="inline-flex items-center gap-2 bg-rose-100 hover:bg-rose-200 text-brand-primary font-bold text-xs md:text-sm px-4 py-2 rounded-full transition-colors">
+        <span>← Back to Store</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Landing Hero -->
+  <section class="bg-gradient-to-r from-rose-500 to-pink-600 text-white py-12 px-4 text-center">
+    <div class="max-w-3xl mx-auto space-y-3">
+      <span class="inline-block bg-white text-rose-600 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow">
+        💍 Story Digital Wedding Collection
+      </span>
+      <h1 class="font-heading text-3xl md:text-5xl font-bold leading-tight">
+        10 Sample Designs for Your Big Day
+      </h1>
+      <p class="text-sm md:text-base text-rose-100 max-w-xl mx-auto">
+        Browse our curated vertical wedding invitation samples. Click any design to preview or select your favorite layout.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main 10-Design Gallery -->
+  <main class="py-10 px-4 max-w-6xl mx-auto w-full flex-1">
+
+    <!-- Filter Buttons -->
+    <div class="flex flex-wrap justify-center gap-2 mb-8" id="filterButtons">
+      <button data-filter="all" class="filter-btn active bg-brand-primary text-white text-xs md:text-sm font-bold px-4 py-2 rounded-full shadow-sm transition">
+        All Designs (10)
+      </button>
+      <button data-filter="floral" class="filter-btn bg-white hover:bg-rose-100 text-brand-dark text-xs md:text-sm font-bold px-4 py-2 rounded-full border border-rose-200 transition">
+        Floral & Romantic
+      </button>
+      <button data-filter="minimalist" class="filter-btn bg-white hover:bg-rose-100 text-brand-dark text-xs md:text-sm font-bold px-4 py-2 rounded-full border border-rose-200 transition">
+        Minimalist & Modern
+      </button>
+      <button data-filter="classic" class="filter-btn bg-white hover:bg-rose-100 text-brand-dark text-xs md:text-sm font-bold px-4 py-2 rounded-full border border-rose-200 transition">
+        Classic & Luxe
+      </button>
+    </div>
+
+    <!-- 10 Sample Designs Grid -->
+    <div id="samplesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+
+      <!-- SAMPLE 1 -->
+      <article data-category="floral" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#01</span>
+            <img src="wedding samples/wedding-sample-1.jpg" alt="Sample 1 - Blush Peony Story" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Blush Peony Story</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Soft watercolor roses with clean script headings.</p>
+        </div>
+        <button onclick="openSampleModal('Blush Peony Story (#01)', 'Soft watercolor roses with clean script headings.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 2 -->
+      <article data-category="minimalist" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#02</span>
+            <img src="wedding samples/wedding-sample-2.jpg" alt="Sample 2 - Pure Ivory Arch" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Pure Ivory Arch</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Airy modern frame ideal for garden ceremonies.</p>
+        </div>
+        <button onclick="openSampleModal('Pure Ivory Arch (#02)', 'Airy modern frame ideal for garden ceremonies.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 3 -->
+      <article data-category="classic" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#03</span>
+            <img src="wedding samples/wedding-sample-3.jpg" alt="Sample 3 - Rose Gold Crest" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Rose Gold Crest</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Timeless monogram layout for formal receptions.</p>
+        </div>
+        <button onclick="openSampleModal('Rose Gold Crest (#03)', 'Timeless monogram layout for formal receptions.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 4 -->
+      <article data-category="floral" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#04</span>
+            <img src="wedding samples/wedding-sample-4.jpg" alt="Sample 4 - Meadow Wildflower" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Meadow Wildflower</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Botanical accents with warm romantic typography.</p>
+        </div>
+        <button onclick="openSampleModal('Meadow Wildflower (#04)', 'Botanical accents with warm romantic typography.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 5 -->
+      <article data-category="minimalist" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#05</span>
+            <img src="wedding samples/wedding-sample-5.jpg" alt="Sample 5 - Editorial Serif" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Editorial Serif</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Magazine-inspired story card with bold date focus.</p>
+        </div>
+        <button onclick="openSampleModal('Editorial Serif (#05)', 'Magazine-inspired story card with bold date focus.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 6 -->
+      <article data-category="floral" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#06</span>
+            <img src="wedding samples/wedding-sample-6.jpg" alt="Sample 6 - Velvet Rose Romance" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Velvet Rose Romance</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Rich berry-pink tones suited for evening celebrations.</p>
+        </div>
+        <button onclick="openSampleModal('Velvet Rose Romance (#06)', 'Rich berry-pink tones suited for evening celebrations.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 7 -->
+      <article data-category="classic" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#07</span>
+            <img src="wedding samples/wedding-sample-7.jpg" alt="Sample 7 - Pearl Ribbon" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Pearl Ribbon</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Graceful border accents and clean RSVP details.</p>
+        </div>
+        <button onclick="openSampleModal('Pearl Ribbon (#07)', 'Graceful border accents and clean RSVP details.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 8 -->
+      <article data-category="minimalist" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#08</span>
+            <img src="wedding samples/wedding-sample-8.jpg" alt="Sample 8 - Sunset Glass Frame" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Sunset Glass Frame</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Contemporary translucent card layout for couple photos.</p>
+        </div>
+        <button onclick="openSampleModal('Sunset Glass Frame (#08)', 'Contemporary translucent card layout for couple photos.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 9 -->
+      <article data-category="floral" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#09</span>
+            <img src="wedding samples/wedding-sample-9.jpg" alt="Sample 9 - Sakura Whisper" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Sakura Whisper</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Delicate blossom motif with balanced spacing.</p>
+        </div>
+        <button onclick="openSampleModal('Sakura Whisper (#09)', 'Delicate blossom motif with balanced spacing.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+      <!-- SAMPLE 10 -->
+      <article data-category="classic" class="sample-card bg-white rounded-2xl shadow-sm hover:shadow-md transition-all p-3.5 border border-rose-100 flex flex-col justify-between">
+        <div>
+          <div class="relative mb-3 overflow-hidden rounded-xl bg-rose-50 aspect-[9/16] flex items-center justify-center">
+            <span class="absolute top-2 left-2 z-10 bg-white/90 text-brand-primary text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">#10</span>
+            <img src="wedding samples/wedding-sample-10.jpg" alt="Sample 10 - Forever & Always Suite" draggable="false" class="protected-img w-full h-full object-cover">
+          </div>
+          <h2 class="font-heading text-base font-bold text-brand-dark">Forever & Always Suite</h2>
+          <p class="text-xs text-gray-500 mt-0.5">Complete story invite look with ceremony & reception flow.</p>
+        </div>
+        <button onclick="openSampleModal('Forever & Always Suite (#10)', 'Complete story invite look with ceremony & reception flow.')" class="mt-3 w-full bg-brand-primary hover:bg-rose-700 text-white text-xs font-bold py-2 rounded-xl transition-colors">
+          Preview Design
+        </button>
+      </article>
+
+    </div>
+
+    <!-- Bottom Callout -->
+    <div class="mt-12 bg-white border border-rose-100 rounded-2xl p-6 text-center shadow-sm">
+      <h3 class="font-heading text-xl md:text-2xl font-bold text-brand-dark">
+        Found a design you love?
+      </h3>
+      <p class="text-xs md:text-sm text-gray-600 mt-1 max-w-lg mx-auto">
+        Head back to the catalog to order your customizable template or message us directly for custom details.
+      </p>
+      <div class="mt-4 flex flex-wrap justify-center gap-3">
+        <a href="index.html#products" class="bg-brand-primary hover:bg-rose-700 text-white text-xs md:text-sm font-bold px-6 py-2.5 rounded-full transition-colors">
+          Back to Products
+        </a>
+        <a href="https://www.facebook.com/zcreationprints" target="_blank" rel="noopener noreferrer" class="bg-rose-100 hover:bg-rose-200 text-brand-primary text-xs md:text-sm font-bold px-6 py-2.5 rounded-full transition-colors">
+          Message on Facebook
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Sample Preview Modal -->
+  <div id="sampleModal" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 text-center shadow-2xl space-y-4">
+      <div class="text-3xl">💍</div>
+      <h3 id="sampleModalTitle" class="font-heading text-xl font-bold text-brand-dark">Sample Design</h3>
+      <p id="sampleModalDesc" class="text-sm text-gray-500">Customizable wedding invitation layout.</p>
+      <div class="flex flex-col gap-2 pt-1">
+        <a href="index.html#products" class="w-full bg-brand-primary hover:bg-rose-700 text-white font-bold py-2.5 rounded-xl text-sm transition-colors">
+          Order This Style
+        </a>
+        <button onclick="closeSampleModal()" class="w-full bg-rose-100 hover:bg-rose-200 text-brand-dark font-bold py-2 rounded-xl text-xs transition-colors">
+          Close Preview
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer (Same Theme as Homepage) -->
+  <footer class="bg-rose-100 text-rose-800 py-8 px-4 text-center text-xs mt-12 border-t border-rose-200">
+    <div class="max-w-4xl mx-auto space-y-2">
+      <p class="font-heading text-sm text-brand-primary font-bold">Z Creations Printing and Invitation &copy; 2026</p>
+      <p>Instant Digital Downloads & Custom Printing Templates</p>
+      <p class="text-rose-600/80 pt-2 font-semibold">Powered by Zitro Digital</p>
+    </div>
+  </footer>
+
+  <script>
+    // Category Filter Logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const sampleCards = document.querySelectorAll('.sample-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-brand-primary', 'text-white', 'shadow-sm');
+          b.classList.add('bg-white', 'hover:bg-rose-100', 'text-brand-dark', 'border', 'border-rose-200');
+        });
+
+        btn.classList.remove('bg-white', 'hover:bg-rose-100', 'text-brand-dark', 'border', 'border-rose-200');
+        btn.classList.add('bg-brand-primary', 'text-white', 'shadow-sm');
+
+        sampleCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Modal Controls
+    function openSampleModal(title, desc) {
+      document.getElementById('sampleModalTitle').innerText = title;
+      document.getElementById('sampleModalDesc').innerText = desc;
+      document.getElementById('sampleModal').classList.remove('hidden');
+    }
+
+    function closeSampleModal() {
+      document.getElementById('sampleModal').classList.add('hidden');
+    }
+
+    // Content Protection & Keyboard Shortcut Deterrents
+    document.addEventListener('contextmenu', function (e) {
+      e.preventDefault();
+    });
+
+    document.addEventListener('dragstart', function (e) {
+      if (e.target.nodeName === 'IMG') {
+        e.preventDefault();
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if ((e.ctrlKey || e.metaKey) && ['s', 'u', 'p', 'c'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+      if (e.key === 'F12') {
+        e.preventDefault();
+      }
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i', 'j', 'c'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+  </script>
+
+</body>
+</html>
